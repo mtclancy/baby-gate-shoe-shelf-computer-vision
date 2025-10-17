@@ -1,0 +1,13 @@
+train: /usr/src/datasets/train/images
+val: /usr/src/datasets/valid/images
+test: /usr/src/datasets/test/images
+
+nc: 2
+names: ['0', '1']
+
+roboflow:
+  workspace: mike-personal
+  project: baby-gate
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mike-personal/baby-gate/dataset/1

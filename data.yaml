@@ -1,0 +1,13 @@
+train: /usr/src/datasets/train/images
+val: /usr/src/datasets/valid/images
+test: /usr/src/datasets/test/images
+
+nc: 3
+names: ['0', '1', '2']
+
+roboflow:
+  workspace: mike-personal
+  project: shoe-shelf
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mike-personal/shoe-shelf/dataset/3

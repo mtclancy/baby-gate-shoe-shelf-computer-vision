@@ -1,0 +1,12 @@
+# Start training from a pretrained *.pt model using GPUs 0 and 1
+yolo detect train data=/usr/src/ultralytics/data.yaml model=/usr/src/ultralytics/yolov8n.pt epochs=100 imgsz=640 device=mps
+
+yolo detect predict model=/usr/src/ultralytics/runs/detect/train2/weights/best.pt source='/usr/src/datasets/test/images/shoe47_jpg.rf.e9e5d8277578c2d7c04925cfe926a21c.jpg' save_txt=true
+
+ssh 192.168.1.214 
+
+scp -r 192.168.1.214:/home/mclancy/training_images /Users/mclancy/Documents/training_photos
+
+scp -r /Users/mclancy/Documents/yolo/runs/detect/train2/weights/best.pt 192.168.1.214:/home/mclancy/babygate
+
+.venv/bin/python

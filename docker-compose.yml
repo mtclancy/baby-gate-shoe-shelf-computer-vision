@@ -1,0 +1,14 @@
+version: '3.9'
+
+services:
+  yolo:
+    build:
+      dockerfile: ./yolo.dockerfile
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./data:/usr/src/datasets
+      - ./runs:/usr/src/ultralytics/runs
+      - ./data.yaml:/usr/src/ultralytics/data.yaml
+      - ./shoe_shelf:/usr/src/ultralytics/shoe_shelf
+      - ./scripts:/usr/src/ultralytics/scripts
